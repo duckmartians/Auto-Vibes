@@ -32,7 +32,7 @@ Gói **Basic** miễn phí **không chạy được việc tạo** trên Vibes A
 
 | Gói | 1 tháng | 6 tháng | 1 năm | Bao gồm |
 |---|---|---|---|---|
-| **Lite** | 50.000 ₫ | 250.000 ₫ | 500.000 ₫ | Tạo ảnh &amp; video trên Vibes AI · 10 luồng · không giới hạn prompt · 10 tác vụ trong hàng chờ · 4 ảnh / 4 video mỗi prompt · mọi chế độ tham chiếu · tự thử lại lỗi · chỉ dùng cho tiện ích |
+| **Lite** | 70.000 ₫ | 350.000 ₫ | 700.000 ₫ | Tạo ảnh &amp; video trên Vibes AI · 10 luồng · không giới hạn prompt · 10 tác vụ trong hàng chờ · 4 ảnh / 4 video mỗi prompt · mọi chế độ tham chiếu · tự thử lại lỗi · chỉ dùng cho tiện ích |
 | **Plus** | 100.000 ₫ | 500.000 ₫ | 1.000.000 ₫ | Mọi thứ của Lite + app máy tính G-Labs Studio (gói Plus) |
 | **Max** | 200.000 ₫ | 1.000.000 ₫ | 2.000.000 ₫ | Mọi thứ của Plus · hàng chờ không giới hạn, tối đa 1000 luồng · G-Labs Studio gói Max, gồm máy chủ Webhook API |
 
