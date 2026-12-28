@@ -30,13 +30,13 @@ Bạn cần hai tài khoản:
 
 Gói **Basic** miễn phí **không chạy được việc tạo** trên Vibes AI - cần gói **Lite** trở lên. Gói chỉ trả cho công cụ tự động hoá, **không** có nghĩa là tạo không giới hạn. Gói không tự gia hạn.
 
-| Gói | 1 tháng | 6 tháng | 1 năm | Bao gồm |
-|---|---|---|---|---|
-| **Lite** | 70.000 ₫ | 350.000 ₫ | 700.000 ₫ | Tạo ảnh &amp; video trên Vibes AI · 10 luồng · không giới hạn prompt · 10 tác vụ trong hàng chờ · 4 ảnh / 4 video mỗi prompt · mọi chế độ tham chiếu · tự thử lại lỗi · chỉ dùng cho tiện ích |
-| **Plus** | 100.000 ₫ | 500.000 ₫ | 1.000.000 ₫ | Mọi thứ của Lite + app máy tính G-Labs Studio (gói Plus) |
-| **Max** | 200.000 ₫ | 1.000.000 ₫ | 2.000.000 ₫ | Mọi thứ của Plus · hàng chờ không giới hạn, tối đa 1000 luồng · G-Labs Studio gói Max, gồm máy chủ Webhook API |
+| Gói | Bao gồm |
+|---|---|
+| **Lite** | Tạo ảnh &amp; video trên Vibes AI · 10 luồng · không giới hạn prompt · 10 tác vụ trong hàng chờ · 4 ảnh / 4 video mỗi prompt · mọi chế độ tham chiếu · tự thử lại lỗi · chỉ dùng cho tiện ích |
+| **Plus** | Mọi thứ của Lite + app máy tính G-Labs Studio (gói Plus) |
+| **Max** | Mọi thứ của Plus · hàng chờ không giới hạn, tối đa 1000 luồng · G-Labs Studio gói Max, gồm máy chủ Webhook API |
 
-6 tháng giá bằng 5 tháng, 1 năm bằng 10 tháng. Mua ngay trong tiện ích: bấm **huy hiệu gói** ở thanh trên → **Nâng cấp**, rồi thanh toán bằng chuyển khoản **VietQR** (ngân hàng Việt Nam), **PayPal** hoặc **USDT / Binance** - trả bằng PayPal hoặc USDT thì tính theo giá USD (Lite $3, Plus $5, Max $10 mỗi tháng). Thanh toán xong đợi 1-3 phút rồi bấm **Làm mới trạng thái**. Nâng Plus → Max giữa kỳ chỉ tính phần chênh theo số ngày còn lại.
+Gói có thời hạn 1 tháng, 6 tháng hoặc 1 năm. Mua ngay trong tiện ích: bấm **huy hiệu gói** ở thanh trên → **Nâng cấp**. Xem giá và thanh toán ngay tại đó. Thanh toán xong đợi 1-3 phút rồi bấm **Làm mới trạng thái**. Nâng Plus → Max giữa kỳ chỉ tính phần chênh theo số ngày còn lại.
 
 Đã có gói **Plus / Max của G-Labs Studio**? Đăng nhập cùng tài khoản Google - hai gói này dùng được cả app máy tính lẫn tiện ích. Mỗi bản quyền chạy trên một thiết bị tại một thời điểm: đăng nhập ở nơi khác sẽ đăng xuất phiên này.
 

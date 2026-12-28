@@ -30,13 +30,13 @@ You need two accounts:
 
 The free **Basic** plan **cannot run generation** on Vibes AI - you need **Lite** or higher. Plans pay for the automation tool only; they do **not** mean unlimited generation. Plans never auto-renew.
 
-| Plan | 1 month | 6 months | 1 year | What you get |
-|---|---|---|---|---|
-| **Lite** | $3 | $15 | $30 | Image &amp; video generation on Vibes AI · 10 threads · unlimited prompts · 10 tasks in the queue · 4 images / 4 videos per prompt · every reference mode · auto retry · extension only |
-| **Plus** | $5 | $25 | $50 | Everything in Lite + the G-Labs Studio desktop app (Plus) |
-| **Max** | $10 | $50 | $100 | Everything in Plus · unlimited queue, up to 1000 threads · G-Labs Studio Max incl. the Webhook API server |
+| Plan | What you get |
+|---|---|
+| **Lite** | Image &amp; video generation on Vibes AI · 10 threads · unlimited prompts · 10 tasks in the queue · 4 images / 4 videos per prompt · every reference mode · auto retry · extension only |
+| **Plus** | Everything in Lite + the G-Labs Studio desktop app (Plus) |
+| **Max** | Everything in Plus · unlimited queue, up to 1000 threads · G-Labs Studio Max incl. the Webhook API server |
 
-6 months cost the same as 5, a year the same as 10. Buy inside the extension: click the **plan badge** in the top bar → **Upgrade**, then pay by **PayPal**, **USDT / Binance**, or **VietQR** bank transfer (Vietnamese banks only). After paying, wait 1-3 minutes and click **Refresh status**. Upgrading Plus → Max mid-term only charges the difference for the days left.
+Plans last 1 month, 6 months or 1 year. Buy inside the extension: click the **plan badge** in the top bar → **Upgrade**. Prices are shown there, and you pay there too. After paying, wait 1-3 minutes and click **Refresh status**. Upgrading Plus → Max mid-term only charges the difference for the days left.
 
 Already on **G-Labs Studio Plus / Max**? Sign in with the same Google account - those plans cover both the desktop app and this extension. A licence runs on one device at a time: signing in elsewhere signs this session out.
 
